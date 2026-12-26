@@ -1,0 +1,6 @@
+{
+  "name": "Land Records Management System",
+  "description": "Java, Swing, JDBC, and MySQL Land Records Management System project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
